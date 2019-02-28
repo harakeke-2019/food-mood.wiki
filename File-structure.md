@@ -1,7 +1,18 @@
 
 ```
 Client/
-
+  actions/
+   index.js
+   auth.js
+  reducers/
+   index.js
+   auth.js
+  api/
+  components/
+   App.js
+   Login.js
+   Register.js
+index.js
 server/
   auth/
    hash.js
